@@ -1,26 +1,28 @@
 # Welcome to the yandex-disk-indicator wiki!
 
 Yandex.disk Indicator is python wrapper for yandex-disk CLI utility.
-Initially it was developed partly based on code fro grive-tools prjoect created by Christiaan Diedericks (www.thefanclub.co.za). But now it is fully redesigned and rewritten within OOP model.
+
+Initially it was developed partly based on code from grive-tools prjoect created by Christiaan Diedericks (www.thefanclub.co.za). But now it is fully redesigned and rewritten within OOP model.
 
 Yandex.disk Indicator supports all functionality of yandex-disk CLI utiliy.
 
 It initially designed for Ubuntu Linux (with different DEs), but it was successfully installed on many other debian- and ubuntu-based distributions.
 
-Ubuntu deb packages available on LaunchPad PPA: https://launchpad.net/~slytomcat/+archive/ubuntu/ppa
+Last versions of Ubuntu deb packages available on LaunchPad PPA: https://launchpad.net/~slytomcat/+archive/ubuntu/ppa
 
 Interface languges: English, Russian, Greek
 
-Usage: yandex-disk-indicator [-l<n>]
+Usage: 
+    yandex-disk-indicator [-l<n>]
 
 Command line options:
  -l<n>   Set logging level to value <n>.
-         Logging level value can be:
-            10 - to show all messages (DEBUG)
-            20 - to show all messages except debugging messages (INFO)
-            30 - to show all messages except debugging and info messages (WARNING)
-            40 - to show only error and critical messages (ERROR)
-            50 - to show critical messages only (CRITICAL)
+ Logging level value can be:
+  10 - to show all messages (DEBUG)
+  20 - to show all messages except debugging messages (INFO)
+  30 - to show all messages except debugging and info messages (WARNING)
+  40 - to show only error and critical messages (ERROR)
+  50 - to show critical messages only (CRITICAL)
 
 
 Developers notes:
@@ -32,10 +34,11 @@ This Git repository code assumes that:
 - compiled language files (translations/*.mo) are located in the system depended folders (i.e. usr/share/locale/{LANG}/LC_MESSAGES/ in Linux)
 - indicator settings are stored in ~/.config/yd-tools/yandex-disk-indicator.conf (file is automatically created on the first start).
 
-The 'build' directory contains scripts and settings for DEB package or DEB sources creation. Additional tools are required for those scripts: devscripts, debhelper and dput (if you want to upload package to launchpad PPA).
+The 'build' directory contains scripts and settings for DEB package and DEB sources creation. Additional tools are required for those scripts: devscripts, debhelper and dput (if you want to upload package to launchpad PPA). Note that if you want to use scripts then you have to change the key ID (to your own) in build_deb.sh and make_source.changes.sh scripts.
 
 ## Support
 Don't hesitate to create an issue in case of any problem or question about the Yandex.Disk Indicator.
+
 For getting debug information: run in the terminal:
     yandex-disk-indicator -l10 > logfile.log
 and attach the logging file to issue.
