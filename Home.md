@@ -1,6 +1,6 @@
 # Welcome to the yandex-disk-indicator wiki!
 
-Yandex.disk Indicator is python wrapper for yandex-disk CLI utility.
+Yandex.disk Indicator is python wrapper for yandex-disk CLI utility. 
 
 Initially it was developed partly based on code from grive-tools prjoect created by Christiaan Diedericks (www.thefanclub.co.za). But now it is fully redesigned and rewritten within OOP model.
 
@@ -9,6 +9,12 @@ Yandex.disk Indicator supports all functionality of yandex-disk CLI utiliy.
 It initially designed for Ubuntu Linux (with different DEs), but it was successfully installed on many other debian- and ubuntu-based distributions.
 
 Last versions of Ubuntu deb packages available on LaunchPad PPA: https://launchpad.net/~slytomcat/+archive/ubuntu/ppa
+
+Certainly you have to install yandex-disk CLI utility first.
+
+DEB scripts will warn you if CLI utility not installed and it stop the Indicator installation. So, just go to [Yandex support page](https://yandex.ru/support/disk/cli-clients.xml#cli-install) and follow the instructions to insltall the client.
+
+You can configure CLI utility in console or just run the Indicator and follow through the configuration (within GUI interface).
 
 Interface languges: English, Russian, Greek
 
