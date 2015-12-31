@@ -10,9 +10,11 @@ It initially designed for Ubuntu Linux (with different DEs), but it was successf
 
 Last versions of Ubuntu deb packages available on LaunchPad PPA: https://launchpad.net/~slytomcat/+archive/ubuntu/ppa
 
+Alternatively You can install Yandex-Disk Indicator manually via build/install.sh script 
+ 
 Certainly you have to install yandex-disk CLI utility first.
 
-DEB scripts will warn you if CLI utility not installed and it stop the Indicator installation. So, just go to [Yandex support page](https://yandex.ru/support/disk/cli-clients.xml#cli-install) and follow the instructions to insltall the client.
+DEB scripts will warn you if the CLI utility not installed before and it stop the Indicator installation. So, just go to [Yandex support page](https://yandex.ru/support/disk/cli-clients.xml#cli-install) and follow the instructions to install the CLI utility.
 
 You can configure CLI utility in console or just run the Indicator and follow through the configuration (within GUI interface).
 
@@ -40,7 +42,7 @@ This Git repository code assumes that:
 - compiled language files (translations/*.mo) are located in the system depended folders (i.e. usr/share/locale/{LANG}/LC_MESSAGES/ in Linux)
 - indicator settings are stored in ~/.config/yd-tools/yandex-disk-indicator.conf (file is automatically created on the first start).
 
-The 'build' directory contains scripts and settings for DEB package and DEB sources creation. Additional tools are required for those scripts: devscripts, debhelper and dput (if you want to upload package to launchpad PPA). Note that if you want to use scripts then you have to change the key ID (to your own) in build_deb.sh and make_source.changes.sh scripts.
+The 'build' directory contains some useful scripts and settings for DEB package and DEB sources creation. install.sh script just copy all necessary files in to your system (without any package creation). Additional tools are required for building of BEB package: devscripts, debhelper and dput (if you want to upload package to launchpad PPA). Note that if you want to use scripts then you have to change the key ID (to your own) in build_deb.sh and make_source.changes.sh scripts.
 
 ## Support
 Don't hesitate to create an issue in case of any problem or question about the Yandex.Disk Indicator.
