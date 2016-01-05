@@ -10,7 +10,7 @@ It initially designed for Ubuntu Linux (with different DEs), but it was successf
 
 Last versions of Ubuntu deb packages available on LaunchPad PPA: https://launchpad.net/~slytomcat/+archive/ubuntu/ppa
 
-Alternatively You can install Yandex-Disk Indicator manually via build/install.sh script 
+Alternatively You can install Yandex-Disk Indicator manually from downloaded sources. Download last release, unzip it, and run build/install.sh script with root privileges. 
  
 Certainly you have to install yandex-disk CLI utility first.
 
@@ -18,9 +18,9 @@ DEB scripts will warn you if the CLI utility not installed before and it stop th
 
 You can configure CLI utility in console or just run the Indicator and follow through the configuration (within GUI interface).
 
-Interface languges: English, Russian, Greek
+Interface languages: English, Russian, Greek
 
-Usage: 
+##Usage: 
     yandex-disk-indicator [-l<n>]
 
 Command line options:
@@ -38,7 +38,7 @@ Command line options:
   50 - to show critical messages only (CRITICAL)
 
 
-Developers notes:
+##Developers notes:
 
 This Git repository code assumes that:
 - yandex-disk-indicator.py is copied to /usr/bin/yandex-disk-indicator and marked as executable (chmod a+x ...)
