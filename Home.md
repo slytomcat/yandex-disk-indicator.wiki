@@ -21,11 +21,11 @@ You can configure CLI utility in console or just run the Indicator and follow th
 Interface languages: English, Russian, Greek
 
 ##Usage: 
-    yandex-disk-indicator [-l<n>]
+    yandex-disk-indicator [-l\<n\>]
 
 Command line options:
 
- -l<n>   Set logging level to value <n>.
+ -l\<n\>   Set logging level to value \<n\>.
 
  Logging level value can be:
 
