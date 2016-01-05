@@ -24,7 +24,9 @@ Interface languages: English, Russian, Greek
     yandex-disk-indicator [-l<n>]
 
 Command line options:
+
  -l<n>   Set logging level to value <n>.
+
  Logging level value can be:
 
   10 - to show all messages (DEBUG)
