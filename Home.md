@@ -1,13 +1,13 @@
 # Welcome to the yandex-disk-indicator wiki!
 
-Yandex.disk Indicator is python wrapper for yandex-disk CLI utility. It shows synchronization status in toolbar panel (within indicators plugin) and inform about synchronization status changes via desktop notification (notifications can be switched off). Indicator menu shows the Yandex-disk status and properties (total, used and available space) and list of last synchronized files. Raw output from 'yandex-disk status' call can be reviewed by click on current status.
+Yandex.disk Indicator is python wrapper for yandex-disk CLI utility. It shows synchronization status in desktop panel (within indicators plugin) and inform about synchronization status changes via desktop notification (notifications can be switched off). Indicator menu shows the Yandex-disk status and properties (total, used and available space) and list of last synchronized files. Raw output from 'yandex-disk status' call can be reviewed by click on current status.
 In settings you can tune indicator behavior and setting of yandex-disk daemon.
 
 Initially it was developed partly based on code from grive-tools project created by Christiaan Diedericks (www.thefanclub.co.za). But now it is fully redesigned and rewritten within OOP model.
 
 Yandex.disk Indicator supports all functionality of yandex-disk CLI utility.
 
-It initially designed for Ubuntu Linux (with different DEs), but it was successfully installed on many other debian- and ubuntu-based distributions.
+It initially designed for Ubuntu Linux (with different DEs), but it was successfully installed on many other distributions.
 
 Last versions of Ubuntu deb packages available on LaunchPad PPA: https://launchpad.net/~slytomcat/+archive/ubuntu/ppa
 
@@ -15,7 +15,7 @@ Alternatively You can install Yandex-Disk Indicator manually from downloaded sou
  
 Certainly you have to install yandex-disk CLI utility first.
 
-DEB scripts will warn you if the CLI utility not installed before and it stop the Indicator installation. So, just go to [Yandex support page](https://yandex.ru/support/disk/cli-clients.xml#cli-install) and follow the instructions to install the CLI utility.
+DEB installation script will warn you if the CLI utility not installed before and it stop the Indicator installation. So, just go to [Yandex support page](https://yandex.ru/support/disk/cli-clients.xml#cli-install) and follow the instructions to install the CLI utility.
 
 You can configure CLI utility in console or just run the Indicator and follow through the configuration (within GUI interface).
 
