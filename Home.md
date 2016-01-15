@@ -22,19 +22,22 @@ You can configure CLI utility in console or just run the Indicator and follow th
 Interface languages: English, Russian, Greek
 
 ##Usage: 
-    yandex-disk-indicator [-l\<n\>]
+    yandex-disk-indicator.py [-l {10,20,30,40,50}] [-c path] [-h] [-v]
 
-Command line options:
-
- -l\<n\>   Set logging level to value \<n\>.
-
- Logging level value can be:
-
-+  10 - to show all messages (DEBUG)
-+  20 - to show all messages except debugging messages (INFO)
-+  30 - to show all messages except debugging and info messages (WARNING) - default setting
-+  40 - to show only error and critical messages (ERROR)
-+  50 - to show critical messages only (CRITICAL)
+    Options:
+      -l {10,20,30,40,50}, --log {10,20,30,40,50}
+                        Sets the logging level: 
+                         10 - to show all messages (DEBUG), 
+                         20 - to show all messages except debugging messages (INFO),
+                         30 - to show all messages except debugging and info messages (WARNING),
+                         40 - to show only error and critical messages (ERROR),
+                         50 - to show critical messages only (CRITICAL). 
+                        Default: 30
+      -c path, --config path
+                        Path to configuration file of YandexDisk daemon.
+                        Default: ~/.config/yandex-disk/config.cfg
+      -h, --help            Show this help message and exit
+      -v, --version         Print version and exit
 
 
 ##Developers notes:
