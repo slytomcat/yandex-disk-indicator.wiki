@@ -1,5 +1,7 @@
 # Welcome to the yandex-disk-indicator wiki!
 
+![Screenshot](http://itmages.ru/image/view/3418557/82f3f771)
+
 Yandex.disk Indicator is python wrapper for yandex-disk CLI utility. It shows synchronization status in desktop panel (within indicators plugin) and inform about synchronization status changes via desktop notification (notifications can be switched off). Indicator menu shows the Yandex-disk status and properties (total, used and available space) and list of last synchronized files. Raw output from 'yandex-disk status' call can be reviewed by click on current status.
 In settings you can tune indicator behavior and setting of yandex-disk daemon.
 
@@ -34,10 +36,16 @@ Interface languages: English, Russian, Greek
                          50 - to show critical messages only (CRITICAL). 
                         Default: 30
       -c path, --config path
-                        Path to configuration file of YandexDisk daemon.
-                        Default: ~/.config/yandex-disk/config.cfg
-      -h, --help            Show this help message and exit
-      -v, --version         Print version and exit
+                        Path to configuration file of YandexDisk daemon.Daemon
+                        This daemon will be added to daemons list if it is
+                        not in the current configuration. Default: ~/.config
+                        /yandex-disk/config.cfg
+      -r path, --remove path
+                        Path to configuration file of daemon that should be
+                        removed from daemos list. Default: ''
+
+      -h, --help        Show this help message and exit
+      -v, --version     Print version and exit
 
 
 ##Developers notes:
