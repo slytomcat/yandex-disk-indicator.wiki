@@ -38,8 +38,7 @@ Interface languages: English, Russian, Greek
       -c path, --config path
                         Path to configuration file of YandexDisk daemon.Daemon
                         This daemon will be added to daemons list if it is
-                        not in the current configuration. Default: ~/.config
-                        /yandex-disk/config.cfg
+                        not in the current configuration. Default: ''
       -r path, --remove path
                         Path to configuration file of daemon that should be
                         removed from daemos list. Default: ''
