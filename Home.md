@@ -24,7 +24,7 @@ You can configure CLI utility in console or just run the Indicator and follow th
 Interface languages: English, Russian, Greek
 
 ##Usage: 
-    yandex-disk-indicator.py [-l {10,20,30,40,50}] [-c path] [-h] [-v]
+    yandex-disk-indicator.py [-l {10,20,30,40,50}] [-c path] [-r path] [-h] [-v]
 
     Options:
       -l {10,20,30,40,50}, --log {10,20,30,40,50}
