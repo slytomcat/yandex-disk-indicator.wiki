@@ -1,6 +1,6 @@
 # Welcome to the yandex-disk-indicator wiki!
 
-![Screenshot](http://itmages.ru/image/view/3418557/82f3f771)
+![Screenshot](https://github.com/slytomcat/yandex-disk-indicator/blob/master/ScreenShots/ScreenshotYDIen.png)
 
 Yandex.disk Indicator is python wrapper for yandex-disk CLI utility. It shows synchronization status in desktop panel (within indicators plugin) and inform about synchronization status changes via desktop notification (notifications can be switched off). Indicator menu shows the Yandex-disk status and properties (total, used and available space) and list of last synchronized files. Raw output from 'yandex-disk status' call can be reviewed by click on current status.
 In settings you can tune indicator behavior and setting of yandex-disk daemon.
