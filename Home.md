@@ -21,7 +21,7 @@ DEB installation script will warn you if the CLI utility not installed before an
 
 You can configure CLI utility in console or just run the Indicator and follow through the configuration (within GUI interface).
 
-Interface languages: English, Russian, Greek
+Interface languages supported: English, Russian, Greek, Bulgarian.
 
 ##Usage: 
     yandex-disk-indicator.py [-l {10,20,30,40,50}] [-c path] [-r path] [-h] [-v]
