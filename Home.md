@@ -54,9 +54,20 @@ This Git repository code assumes that:
 - fm-actions/ and icons/ folders, ya-setup files are located in /usr/share/yd-tools
 - *.desktop files should be placed in /usr/share/applications folder
 - compiled language files (translations/*.mo) are located in the system depended folders (i.e. usr/share/locale/{LANG}/LC_MESSAGES/ in Linux)
+- ya-setup utility translations files (translations/ya-setup*.lang) are located in /usr/share/yd-tools/translation folder
+NOTE: All action above can be done via running of build/install.sh script
 - indicator settings are stored in ~/.config/yd-tools/yandex-disk-indicator.conf (file is automatically created on the first start).
 
-The 'build' directory contains some useful scripts and settings for DEB package and DEB sources creation. install.sh script just copy all necessary files in to your system (without any package creation). Additional tools are required for building of DEB package: devscripts, debhelper and dput (if you want to upload package to launchpad PPA). Note that if you want to use scripts then you have to change the key ID (to your own) in build_deb.sh and make_source.changes.sh scripts.
+
+build - everything that need to build the .deb package or source.changes file (only change key for signatures). Additional tools are required: devscripts, debhelper and dput (if you want to upload package, for example, to launcpad PPA).
+- install.sh - script to install the indicator
+- prepare.sh - creates the package build/instalation image in build/yd-tools/
+- clean.sh - clean build directory
+- bild_deb.sh - creates DEB package
+- make_source.changes.sh - prepares sources for publication
+- publish_to_PPA.sh - prepares sources and publish it to my ppa
+
+Note that if you want to use scripts then you have to change the key ID (to your own) in build_deb.sh and make_source.changes.sh scripts.
 
 ## Support
 Don't hesitate to create an issue in case of any problem or question about the Yandex.Disk Indicator.
