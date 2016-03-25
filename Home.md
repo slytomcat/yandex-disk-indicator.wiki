@@ -55,6 +55,7 @@ This Git repository code assumes that:
 - *.desktop files should be placed in /usr/share/applications folder
 - compiled language files (translations/*.mo) are located in the system depended folders (i.e. usr/share/locale/{LANG}/LC_MESSAGES/ in Linux)
 - ya-setup utility translations files (translations/ya-setup*.lang) are located in /usr/share/yd-tools/translation folder
+
 NOTE: All action above can be done via running of build/install.sh script
 - indicator settings are stored in ~/.config/yd-tools/yandex-disk-indicator.conf (file is automatically created on the first start).
 
