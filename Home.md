@@ -3,17 +3,17 @@
 ![Screenshot](https://github.com/slytomcat/yandex-disk-indicator/blob/master/ScreenShots/ScreenshotYDIen.png)
 
 Yandex.disk Indicator is python wrapper for yandex-disk CLI utility. It shows synchronization status in desktop panel (within indicators plugin) and inform about synchronization status changes via desktop notification (notifications can be switched off). Indicator menu shows the Yandex-disk status and properties (total, used and available space) and list of last synchronized files. Raw output from 'yandex-disk status' call can be reviewed by click on current status.
-In settings you can tune indicator behavior and setting of yandex-disk daemon.
+In settings menu you can tune indicator behavior and setting of yandex-disk daemon.
 
 Initially it was developed partly based on code from grive-tools project created by Christiaan Diedericks (www.thefanclub.co.za). But now it is fully redesigned and rewritten within OOP model.
 
 Yandex.disk Indicator supports all functionality of yandex-disk CLI utility.
 
-It initially designed for Ubuntu Linux (with different DEs), but it was successfully installed on many other distributions.
+It initially designed for Ubuntu Linux (with different DEs), but it was successfully installed on many other Linux distributions.
 
 Last versions of Ubuntu deb packages available on LaunchPad PPA: https://launchpad.net/~slytomcat/+archive/ubuntu/ppa
 
-Alternatively You can install Yandex-Disk Indicator manually from downloaded sources. Download last release, unzip it, and run build/install.sh script with root privileges. 
+Alternatively You can install Yandex-Disk Indicator manually from downloaded sources. Download last release or master branch, unzip it, and run build/install.sh script with root privileges. 
  
 Certainly you have to install yandex-disk CLI utility first.
 
@@ -49,18 +49,18 @@ Interface languages supported: English, Russian, Greek, Bulgarian, Belorussian.
 
 ##Developers notes:
 
-This Git repository code assumes that:
+This Git repository assumes that:
 - yandex-disk-indicator.py is copied to /usr/bin/yandex-disk-indicator and marked as executable (chmod a+x ...)
 - fm-actions/ and icons/ folders, ya-setup files are located in /usr/share/yd-tools
 - *.desktop files should be placed in /usr/share/applications folder
-- compiled language files (translations/*.mo) are located in the system depended folders (i.e. usr/share/locale/{LANG}/LC_MESSAGES/ in Linux)
-- ya-setup utility translations files (translations/ya-setup*.lang) are located in /usr/share/yd-tools/translation folder
+- compiled language files (translations/*.mo) are located in the system depended folders (i.e. usr/share/locale/{LANG}/LC_MESSAGES/ in most Linux distributions)
+- ya-setup utility translations files (translations/ya-setup*.lang) are located in /usr/share/yd-tools/translation folder.
 
 NOTE: All action above can be done via running of build/install.sh script
 - indicator settings are stored in ~/.config/yd-tools/yandex-disk-indicator.conf (file is automatically created on the first start).
 
 
-build - everything that need to build the .deb package or source.changes file (only change key for signatures). Additional tools are required: devscripts, debhelper and dput (if you want to upload package, for example, to launcpad PPA).
+build - everything that need to build the .deb package or source.changes file (only change key for signatures and PPA link). Additional tools are required: devscripts, debhelper and dput (if you want to upload package, for example, to launcpad PPA).
 - install.sh - script to install the indicator
 - prepare.sh - creates the package build/instalation image in build/yd-tools/
 - clean.sh - clean build directory
@@ -74,5 +74,7 @@ Note that if you want to use scripts then you have to change the key ID (to your
 Don't hesitate to create an issue in case of any problem or question about the Yandex.Disk Indicator.
 
 For getting debug information: run in the terminal:
+
     yandex-disk-indicator -l10 > logfile.log
+
 and attach the logging file to issue.
