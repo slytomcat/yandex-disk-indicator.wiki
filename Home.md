@@ -46,6 +46,7 @@ Interface languages supported: English, Russian, Greek, Bulgarian, Belorussian.
       -h, --help        Show this help message and exit
       -v, --version     Print version and exit
 
+As you can see indicator can handle several demons (they are shown as separate icons in toolbar). --config key allows to add new daemon by specifying the daemon configuration file. You may configure the new daemon (with new user account, folder, config and id path) in console via **yandex-disk setup** command, or you can specify a new config file path to indicator and indicator suggests you to configure a new daemon via the GUI configuration utility.
 
 ##Developers notes:
 
