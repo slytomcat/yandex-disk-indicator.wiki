@@ -1,5 +1,3 @@
-# FAQ:
-
 ## How to install indicator?
 
 Install the Yandex-disk CLI utility before installing the Indicator (see instruction on [this Yandex support page](https://yandex.com/support/disk/cli-clients.html#cli-install))
