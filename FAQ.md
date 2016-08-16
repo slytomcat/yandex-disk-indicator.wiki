@@ -1,7 +1,9 @@
 # FAQ:
 
 * How to install indicator?
+
 _For ubuntu/debian-based distributions (via Launchpad PPA):_
+
 1. Add source and key into your package management system (apt):
     sudo add-apt-repository ppa:slytomcat/ppa
 2. Update package directory and install indicator
@@ -10,6 +12,7 @@ _For ubuntu/debian-based distributions (via Launchpad PPA):_
 All future updates will come automatically from Launchpad PPA.
 
 _Instaling from GitHub sources_
+
 1. Download latest release from [GitHub](https://github.com/slytomcat/yandex-disk-indicator/releases/latest).
 2. Unzip the archive with sources.
 3. Go to sub-catalog **build**
