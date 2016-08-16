@@ -37,10 +37,13 @@ As this installation is done without package management system - there are no au
 
 ## Known bug/isses/features:
 **File synchronization error with long filenames containing national symbols**
+
 This in not a bug/issue with yandex-disk daemon or Indicator. This is the feature related to file-systems:
 NTFS provides 256 **symbols** for a filename (symbols are stored in UTF-16 encoding, the 512 bytes is allocated for any filename).
 EXT4 and many other linux file-systems provides 256 **bytes** for a filename (symbols are stored in UTF-8 encoding)
+
 When You use only latin symbols in filenames - there is no difference in maximum filename length between NTFS and EXT4 - both can handle files with filenames length up to 256 symbols.
+
 But when You use any national symbol in filename the difference appears: 
 * UTF-8 encoding store any such symbol into 2, 3 or even 4 bytes it reduces the file name length that can be stored into reserved 256 bytes.
 * UTF-16 encoding store all such symbols in the 16 bit and filename length is not reduced in such case.
