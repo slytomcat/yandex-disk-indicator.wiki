@@ -1,14 +1,17 @@
 # FAQ:
 
-* How to install indicator?
+## How to install indicator?
 
 _For ubuntu/debian-based distributions (via Launchpad PPA):_
 
 1. Add source and key into your package management system (apt):
+
     sudo add-apt-repository ppa:slytomcat/ppa
 2. Update package directory and install indicator
+
     sudo apt-get update
     sudo apt-get install yd-tools
+
 All future updates will come automatically from Launchpad PPA.
 
 _Instaling from GitHub sources_
@@ -17,9 +20,11 @@ _Instaling from GitHub sources_
 2. Unzip the archive with sources.
 3. Go to sub-catalog **build**
 4. Run the install.sh script with root privileges.
+
 As this installation is done without package management system - there are no automatic updates. You have to manually repeat the described procedure again for update the indicator.
 
-* How to report an issue with the indicator?
+## How to report an issue with the indicator?
+
 1. Stop/kill the Indicator (**pkill yd-tools**).
 2. Run in terminal **yandex-disk-indicator -l10**
 3. Repeat the sequence for the problem reproduction.
