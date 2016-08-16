@@ -37,7 +37,7 @@ As this installation is done without package management system - there are no au
 8. Attach the log file or paste the logging into the issue.
 9. Confirm issue.
 
-## Known bug/isses/features:
+## Known bugs/issues/features:
 **File synchronization error with long filenames containing national symbols**
 
 This in not a bug/issue with yandex-disk daemon or Indicator. This is the feature related to file-systems:
