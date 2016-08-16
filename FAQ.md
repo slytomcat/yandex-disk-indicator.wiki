@@ -2,6 +2,8 @@
 
 ## How to install indicator?
 
+Install the Yandex-disk CLI utility before installing the Indicator (see instruction on [this Yandex support page](https://yandex.com/support/disk/cli-clients.html#cli-install))
+
 _For ubuntu/debian-based distributions (via Launchpad PPA):_
 
 1. Add source and key into your package management system (apt):
