@@ -19,7 +19,7 @@ Alternatively You can install Yandex-Disk Indicator manually from downloaded sou
  
 Certainly you have to install yandex-disk CLI utility first.
 
-DEB installation script will warn you if the CLI utility not installed before and it stop the Indicator installation. So, just go to [Yandex support page](https://yandex.ru/support/disk/cli-clients.xml#cli-install) and follow the instructions to install the CLI utility.
+DEB installation script will warn you if the CLI utility not installed before and it stop the Indicator installation. So, just go to [Yandex support page](https://yandex.com/support/disk/cli-clients.xml#cli-install) and follow the instructions to install the CLI utility.
 
 You can configure CLI utility in console or just run the Indicator and follow through the configuration (within GUI interface).
 
