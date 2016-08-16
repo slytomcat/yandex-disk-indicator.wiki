@@ -1,4 +1,4 @@
-## File synchronization error with long filenames containing national symbols**
+## File synchronization error with long filenames containing national symbols
 
 This in not a bug/issue with yandex-disk daemon or Indicator. This is the feature related to file-systems:
 NTFS provides 256 **symbols** for a filename (symbols are stored in UTF-16 encoding, the 512 bytes is allocated for any filename).
