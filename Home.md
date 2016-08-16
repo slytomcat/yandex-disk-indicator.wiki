@@ -77,3 +77,7 @@ Note that if you want to use scripts then you have to change the key ID (to your
 Don't hesitate to create an issue in case of any problem or question about the Yandex.Disk Indicator.
 
 The detailed procedure for problem reports is described in [FAQ](https://github.com/slytomcat/yandex-disk-indicator/wiki/FAQ).
+
+
+## See also
+[Known bugs/issues/features](https://github.com/slytomcat/yandex-disk-indicator/wiki/Known-bugs-issues-features)
