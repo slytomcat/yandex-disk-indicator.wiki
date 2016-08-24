@@ -63,15 +63,14 @@ NOTE: All action above can be done via running of build/install.sh script
 - indicator settings are stored in ~/.config/yd-tools/yandex-disk-indicator.conf (file is automatically created on the first start).
 
 
-build - everything that need to build the .deb package or source.changes file (only change key for signatures and PPA link). Additional tools are required: devscripts, debhelper and dput (if you want to upload package, for example, to launcpad PPA).
+build - everything that need to build the .deb package or source.changes file. Additional tools are required: devscripts, debhelper and dput (if you want to upload package, for example, to launcpad PPA).
 - install.sh - script to install the indicator
 - prepare.sh - creates the package build/instalation image in build/yd-tools/
 - clean.sh - clean build directory
 - bild_deb.sh - creates DEB package
-- make_source.changes.sh - prepares sources for publication
 - publish_to_PPA.sh - prepares sources and publish it to my ppa
 
-Note that if you want to use scripts then you have to change the key ID (to your own) in build_deb.sh and make_source.changes.sh scripts.
+Note that if you want to use bild_deb.sh and publish_to_PPA.sh scripts then you have to change the key ID (to your own) in build_deb.sh and publish_to_PPA.sh scripts.
 
 ## Support
 Don't hesitate to create an issue in case of any problem or question about the Yandex.Disk Indicator.
