@@ -2,7 +2,9 @@
 
 Install the Yandex-disk CLI utility before installing the Indicator (see instruction on [this Yandex support page](https://yandex.com/support/disk/cli-clients.html#cli-install))
 
-_For ubuntu/debian-based distributions (via Launchpad PPA):_
+Select the appropriate method of installation of the three described below (installation of DEB/RPM pachage or from source):
+
+**_DEB-based distributions (Ubuntu/Debian and derivatives)_**
 
 1. Add source and key into your package management system (apt):
 
@@ -14,7 +16,11 @@ _For ubuntu/debian-based distributions (via Launchpad PPA):_
 
 All future updates will come automatically from Launchpad PPA.
 
-_Instaling from GitHub sources_
+**_RPM-based distributions_**
+RPM packages with the Indicator can be found [here](https://pkgs.org/search/yandex-disk-indicator).
+Install RPM via your package manager.
+
+**_Instaling from GitHub sources_**
 
 1. Download latest release from [GitHub](https://github.com/slytomcat/yandex-disk-indicator/releases/latest).
 2. Unzip the archive with sources.
