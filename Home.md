@@ -15,6 +15,8 @@ It initially designed for Ubuntu Linux (with different DEs), but it was successf
 
 Last versions of Ubuntu deb packages available on LaunchPad PPA: https://launchpad.net/~slytomcat/+archive/ubuntu/ppa
 
+RPM packages can be found [here](https://pkgs.org/search/yandex-disk-indicator).
+
 Alternatively You can install Yandex-Disk Indicator manually from downloaded sources. Download last release or master branch, unzip it, and run build/install.sh script with root privileges. See details in [FAQ](https://github.com/slytomcat/yandex-disk-indicator/wiki/FAQ).
  
 Certainly you have to install yandex-disk CLI utility first.
