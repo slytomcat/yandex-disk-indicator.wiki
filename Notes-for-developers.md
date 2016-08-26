@@ -17,4 +17,4 @@
   - changelog - changelog template
 
 ## See also
-[Known bugs/issues/features](https://github.com/slytomcat/yandex-disk-indicator/wiki/Known-bugs-issues-features)
+[Known bugs and features](https://github.com/slytomcat/yandex-disk-indicator/wiki/Known-bugs-issues-features)
