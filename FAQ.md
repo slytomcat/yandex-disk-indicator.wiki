@@ -1,6 +1,6 @@
 ## How to install indicator?
 
-Install the Yandex-disk CLI utility before installing the Indicator (see instruction on [this Yandex support page](https://yandex.com/support/disk/cli-clients.html#cli-install))
+First install the Yandex-disk CLI utility (see instruction on [this Yandex support page](https://yandex.com/support/disk/cli-clients.html#cli-install))
 
 Select the appropriate method of installation of the three described below (installation of DEB/RPM pachage or from source):
 
