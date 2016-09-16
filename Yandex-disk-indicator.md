@@ -31,6 +31,7 @@ Install RPM via your package manager.
 		
 **_Instaling from GitHub sources_**		
 There is no need to complile the sources as the Indicator is written in python/bash code.
+
 1. Download latest release from [GitHub](https://github.com/slytomcat/yandex-disk-indicator/releases/latest).		
 2. Unzip the archive with sources.		
 3. Go to sub-catalog **build**		
