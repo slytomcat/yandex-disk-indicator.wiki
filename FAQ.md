@@ -40,3 +40,7 @@ Yes. You can see all posible option by running **yandex-disk-indicator --help**
 Yes, the Indicator can handle several demons (they are shown as separate icons in toolbar). 
 
 --config key allows to add new daemon by specifying the daemon configuration file. You may configure the new daemon (with new user account, folder, config and id path) in console via **yandex-disk token** command, or you can specify a new config file path to indicator and indicator suggests you to configure a new daemon via the GUI configuration utility (you have to provide user name/password and auth-file location).
+
+## How to donate
+
+This project is a result of many people's contributions. The author of this repository have no idea how to evaluate each contribution and I can't take the responsibility for donations distribution between all participants. But if you want to show Your gratitude to me personally you can donate via PayPal by e-mail slytomcat@mail.ru or by https://www.paypal.me/SlyTomCat/ or via RBK Money wallet RU091375670.
