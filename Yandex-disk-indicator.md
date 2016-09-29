@@ -41,6 +41,8 @@ NOTE: As this type of installation is done without package management system - t
 
 ## Configuration
 
-You can configure CLI utility in console (run: **yandex-disk setup**) or just run the Indicator and follow through the configuration within GUI interface.
+You can configure connection to Yandex.disk in console (run: **yandex-disk setup**) or just run the Indicator and follow through the configuration within GUI interface.
 
+The indicator and synchronization daemon settings are available via indicator menu (click on indicator and select Settings in menu).
+  
 ## [FAQ](https://github.com/slytomcat/yandex-disk-indicator/wiki/FAQ)
