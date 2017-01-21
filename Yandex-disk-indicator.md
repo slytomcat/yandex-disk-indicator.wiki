@@ -7,11 +7,11 @@ Indicator also provides file-manager extensions for: Nautilus, Thunar, Nemo, Dol
 
 Interface languages supported: English, Russian, Greek, Bulgarian, Belorussian.
 
-## Instalation
+## Installation
 
 First install the Yandex-disk CLI utility (see instruction on [this Yandex support page](https://yandex.com/support/disk/cli-clients.html#cli-install))		
 		
-Select the appropriate method of installation of the three described below (installation of DEB/RPM pachage or from source):		
+Select the appropriate method of installation of the three described below (installation of DEB/RPM package or from source):		
 		
 **_DEB-based distributions (Ubuntu/Debian and derivatives)_**		
 		
@@ -29,7 +29,7 @@ All future updates will come automatically from Launchpad PPA.
 RPM packages with the Indicator can be found [here](https://pkgs.org/search/yandex-disk-indicator).		
 Install RPM via your package manager.		
 		
-**_Instaling from GitHub sources_**		
+**_Installing from GitHub sources_**		
 There is no need to complile the sources as the Indicator is written in python/bash code.
 
 1. Download latest release from [GitHub](https://github.com/slytomcat/yandex-disk-indicator/releases/latest).		
