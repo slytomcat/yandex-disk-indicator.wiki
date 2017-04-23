@@ -20,7 +20,7 @@
     sudo add-apt-repository ppa:slytomcat/ppa		
 2. Обновите каталог пакетов и установите индикатор	
 		
-    sudo apt-get update		
+    sudo apt-get update<br>
     sudo apt-get install yd-tools		
 		
 Все последующие обновления индикатора будут автоматически приходить на ваш компьютер.
