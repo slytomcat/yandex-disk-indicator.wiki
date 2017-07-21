@@ -17,7 +17,8 @@ Select the appropriate method of installation of the three described below (inst
 		
 1. Add source and key into your package management system (apt):		
 		
-    sudo add-apt-repository ppa:slytomcat/ppa		
+    sudo add-apt-repository ppa:slytomcat/ppa
+
 2. Update package directory and install indicator		
 		
     sudo apt-get update	
