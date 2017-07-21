@@ -20,7 +20,8 @@ Select the appropriate method of installation of the three described below (inst
     sudo add-apt-repository ppa:slytomcat/ppa		
 2. Update package directory and install indicator		
 		
-    sudo apt-get update		
+    sudo apt-get update	
+	
     sudo apt-get install yd-tools		
 		
 All future updates will come automatically from Launchpad PPA.		
