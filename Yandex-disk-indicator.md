@@ -52,12 +52,14 @@ You can choose the settings for:
 - Desktop notification messages (enabled by default),
 - Icon theme (default theme is for dark panel but You can switch it to theme for light panel)
 - File-manager extensions (enabled by default)
+
 Each daemon settings (see [FAQ](https://github.com/slytomcat/yandex-disk-indicator/wiki/FAQ) to configure several daemons) has following options:
 - The daemon auto-start on indicator startup (enabled by default)
 - Automatic stop of daemon on exit from indicator (disabled by default)
 - Read-Only mode - do not send local changes to cloud (disabled by default)
 - Overwrite mode - overwrite local changes by files from cloud in read-only mode (disabled by default)
 - Excluded folder - local folders that will not be synchronized with cloud (empty list by default)
+
 Note: You have to stop&start daemon to apply last three settings.
 
 ## Icons
