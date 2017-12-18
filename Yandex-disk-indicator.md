@@ -45,6 +45,25 @@ NOTE: As this type of installation is done without package management system - t
 
 You can configure connection to Yandex.disk in console (run: **yandex-disk setup**) or just run the Indicator and follow through the configuration within GUI interface.
 
-The indicator and synchronization daemon settings are available via indicator menu (click on indicator and select Preferences in menu).
-  
+## Settings
+Most indicator setting are available in the Settings dialogue that can be opened from the indicator icon menu.
+You can choose the settings for:
+- The automatic indicator startup on system load (enabled by default), 
+- Desktop notification messages (enabled by default),
+- Icon theme (default theme is for dark panel but You can switch it to theme for light panel)
+- File-manager extensions (enabled by default)
+Each daemon settings (see [FAQ](https://github.com/slytomcat/yandex-disk-indicator/wiki/FAQ) to configure several daemons) has following options:
+- The daemon auto-start on indicator startup (enabled by default)
+- Automatic stop of daemon on exit from indicator (disabled by default)
+- Read-Only mode - do not send local changes to cloud (disabled by default)
+- Overwrite mode - overwrite local changes by files from cloud in read-only mode (disabled by default)
+- Excluded folder - local folders that will not be synchronized with cloud (empty list by default)
+Note: You have to stop&start daemon to apply last three settings.
+
+## Icons
+You can change the original indicator icons on your own icons. 
+Original set of icons is in /usr/share/yd-tools/icons/ (dark and light themes are in corresponding sub-directories).
+User settings for icons are in ~/.config/yd-tools/icons/ (the same structure as in the original icon folder)
+See icons/readme for more details.
+
 ## [FAQ](https://github.com/slytomcat/yandex-disk-indicator/wiki/FAQ)
