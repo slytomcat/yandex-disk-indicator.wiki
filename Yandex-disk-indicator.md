@@ -7,6 +7,8 @@ Indicator also provides file-manager extensions for: Nautilus, Thunar, Nemo, Dol
 
 Interface languages supported: English, Russian, Greek, Bulgarian, Belorussian.
 
+Also pay your attention to the simplified version of the indicator [YD.go](https://github.com/slytomcat/YD.go/wiki)
+
 ## Installation
 
 First install the Yandex-disk CLI utility (see instruction on [this Yandex support page](https://yandex.com/support/disk/cli-clients.html#cli-install))		
