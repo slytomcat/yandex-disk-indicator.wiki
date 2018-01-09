@@ -7,7 +7,7 @@ Indicator also provides file-manager extensions for: Nautilus, Thunar, Nemo, Dol
 
 Interface languages supported: English, Russian, Greek, Bulgarian, Belorussian.
 
-Also pay your attention to the simplified version of the indicator [YD.go](https://github.com/slytomcat/YD.go/wiki)
+Also pay your attention to the simplified version of the indicator [yd-go](https://github.com/slytomcat/yd-go/wiki)
 
 ## Installation
 
