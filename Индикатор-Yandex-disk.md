@@ -7,7 +7,9 @@
 
 Поддерживаются следующие языки интерфейса: Русский, Белорусский, Болгарский, Греческий и Английский.
 
-Обратите также внимание на 2 чуть упрощенные версии индикатора [yd-go](https://github.com/slytomcat/yd-go/wiki)(GTK+) и [yd-qgo](https://github.com/slytomcat/yd-go/wiki)(Qt).
+**Обратите внимание** также на две, чуть более простые версии индикатора [yd-go](https://github.com/slytomcat/yd-go/wiki)(GTK+) и [yd-qgo](https://github.com/slytomcat/yd-go/wiki)(Qt).
+
+**[Поддержать/поблагодарить](https://github.com/slytomcat/yandex-disk-indicator/wiki/%D0%9F%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%B0%D1%82%D1%8C-%D0%BF%D0%BE%D0%B1%D0%BB%D0%B0%D0%B3%D0%BE%D0%B4%D0%B0%D1%80%D0%B8%D1%82%D1%8C)**
 
 ## Установка
 
