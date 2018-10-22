@@ -36,12 +36,13 @@ RPM packages with the Indicator can be found [here](https://pkgs.org/search/yand
 Install RPM via your package manager.		
 		
 **_Installing from GitHub sources_**		
-There is no need to complile the sources as the Indicator is written in python/bash code.
+There is no need to compile the sources as the Indicator is written in python/bash code.
 
-1. Download latest release from [GitHub](https://github.com/slytomcat/yandex-disk-indicator/releases/latest).		
-2. Unzip the archive with sources.		
-3. Go to sub-catalog **build**		
-4. Run the install.sh script with root privileges (**sudo ./install.sh**).		
+1. Check that all dependencies are met. You can find the full list of dependecies in https://github.com/slytomcat/yandex-disk-indicator/blob/master/build/yd-tools/debian/control
+2. Download latest release from [GitHub](https://github.com/slytomcat/yandex-disk-indicator/releases/latest).		
+3. Unzip the archive with sources.		
+4. Go to sub-catalog **build**		
+5. Run the install.sh script with root privileges (**sudo ./install.sh**).		
 		
 NOTE: As this type of installation is done without package management system - there are no automatic updates. You have to manually repeat the described procedure again to update the indicator to a new version.
 
