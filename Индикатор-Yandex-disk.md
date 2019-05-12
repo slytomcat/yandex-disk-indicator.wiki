@@ -32,7 +32,7 @@
 Все последующие обновления индикатора будут автоматически приходить на ваш компьютер.
 
 **_Дистрибутивы с пакетной системой на основе RPM пакетов_**		
-RPM пакеты с индикатором можно найти [тут](https://pkgs.org/search/yandex-disk-indicator).		
+RPM пакеты с индикатором можно найти [тут](https://pkgs.org/search/yandex-disk-indicator) а для Fedora - [тут](http://copr.fedorainfracloud.org/coprs/surfernsk/Personal_repos/package/yandex-disk-indicator/).		
 Установите RPM-пакет через ваш пакетный менеджер.
 
 **_Установка из исходных кодов_**
