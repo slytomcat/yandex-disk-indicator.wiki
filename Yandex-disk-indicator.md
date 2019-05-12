@@ -32,7 +32,7 @@ Select the appropriate method of installation of the three described below (inst
 All future updates will come automatically from Launchpad PPA.		
 		
 **_RPM-based distributions_**		
-RPM packages with the Indicator can be found [here](https://pkgs.org/search/yandex-disk-indicator).		
+RPM packages with the Indicator can be found [here](https://pkgs.org/search/yandex-disk-indicator) or [here](http://copr.fedorainfracloud.org/coprs/surfernsk/Personal_repos/package/yandex-disk-indicator/) for Fedora.		
 Install RPM via your package manager.		
 		
 **_Installing from GitHub sources_**		
