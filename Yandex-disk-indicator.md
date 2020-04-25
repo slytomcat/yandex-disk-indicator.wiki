@@ -75,6 +75,9 @@ See icons/readme for more details.
 
 ## See also
 [FAQ](https://github.com/slytomcat/yandex-disk-indicator/wiki/FAQ)
+
 [Notes for developers](https://github.com/slytomcat/yandex-disk-indicator/wiki/Notes-for-developers)
+
 [Known bugs and features](https://github.com/slytomcat/yandex-disk-indicator/wiki/Known-bugs-and-features)
+
 [Donations](https://github.com/slytomcat/yandex-disk-indicator/wiki/Donations)
