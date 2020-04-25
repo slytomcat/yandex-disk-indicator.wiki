@@ -74,3 +74,5 @@ User settings for icons are in ~/.config/yd-tools/icons/ (the same structure as 
 See icons/readme for more details.
 
 ## [FAQ](https://github.com/slytomcat/yandex-disk-indicator/wiki/FAQ)
+## [Known bugs and features](https://github.com/slytomcat/yandex-disk-indicator/wiki/Known-bugs-and-features)
+## [Donations](https://github.com/slytomcat/yandex-disk-indicator/wiki/Donations)
