@@ -10,6 +10,14 @@
 8. Attach the log file or paste the logging into the issue.
 9. Confirm issue.
 
+## Why the Indicator starts but icon doesn't appear?
+The Indicator shows its icon through the Application Indicators mechanism and this mechanism is provided by different tools in different Desktop Environments (DE). Some modern Desktop Environments (DE) even doesn't provide this mechanism by default. It also important to distinguish the Application indicators and System Tray. Some Apps can show its icon through the both mechanisms. But this Indicator works only as Application indicator.
+
+Below you can find links to some issues that contains solutions for some such cases.
+
+ - GNOME 3.36 : [#218](https://github.com/slytomcat/yandex-disk-indicator/issues/218)
+ - elementary OS 5.0 Juno : [#214](https://github.com/slytomcat/yandex-disk-indicator/issues/214)
+
 ## Is there any command line opions for start the Indicator?
 Yes. You can see all posible option by running **yandex-disk-indicator --help**
 
