@@ -73,6 +73,8 @@ Original set of icons is in /usr/share/yd-tools/icons/ (dark and light themes ar
 User settings for icons are in ~/.config/yd-tools/icons/ (the same structure as in the original icon folder)
 See icons/readme for more details.
 
-## [FAQ](https://github.com/slytomcat/yandex-disk-indicator/wiki/FAQ)
-## [Known bugs and features](https://github.com/slytomcat/yandex-disk-indicator/wiki/Known-bugs-and-features)
-## [Donations](https://github.com/slytomcat/yandex-disk-indicator/wiki/Donations)
+## See also
+[FAQ](https://github.com/slytomcat/yandex-disk-indicator/wiki/FAQ)
+[Notes for developers](https://github.com/slytomcat/yandex-disk-indicator/wiki/Notes-for-developers)
+[Known bugs and features](https://github.com/slytomcat/yandex-disk-indicator/wiki/Known-bugs-and-features)
+[Donations](https://github.com/slytomcat/yandex-disk-indicator/wiki/Donations)
