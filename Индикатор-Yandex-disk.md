@@ -79,5 +79,11 @@ RPM пакеты с индикатором можно найти [тут](https:
 yd-busy1.png -> yd-busy2.png -> yd-busy3.png -> yd-busy4.png - > yd-busy5.png -> yd-busy1.png -> yd-busy2.png -> ... 
 
 Вы можете изменить только отдельные иконки, любая иконка, которая не будет найдена в пользовательских настройках будет браться из оригинальных настроек. Однако набор иконок yd-busy[1-5].png необходимо менять весь целиком. 
+
  
-## [Часто задаваемые вопросы](https://github.com/slytomcat/yandex-disk-indicator/wiki/%D0%A7%D0%B0%D1%81%D1%82%D0%BE-%D0%B7%D0%B0%D0%B4%D0%B0%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5-%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B)
+## Дополнительная информация
+[Часто задаваемые вопросы](https://github.com/slytomcat/yandex-disk-indicator/wiki/%D0%A7%D0%B0%D1%81%D1%82%D0%BE-%D0%B7%D0%B0%D0%B4%D0%B0%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5-%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B)
+
+[Примечания для разработчиков (eng.)](https://github.com/slytomcat/yandex-disk-indicator/wiki/Notes-for-developers) 
+
+[Поддержать/поблагодарить](https://github.com/slytomcat/yandex-disk-indicator/wiki/%D0%9F%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%B0%D1%82%D1%8C-%D0%BF%D0%BE%D0%B1%D0%BB%D0%B0%D0%B3%D0%BE%D0%B4%D0%B0%D1%80%D0%B8%D1%82%D1%8C)
