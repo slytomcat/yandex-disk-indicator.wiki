@@ -7,7 +7,7 @@ Indicator also provides file-manager extensions for: Nautilus, Thunar, Nemo, Dol
 
 Interface languages supported: English, Russian, Greek, Bulgarian, Belorussian.
 
-**Also** pay your attention to the little simplified versions of the indicator [yd-go (GTK+) and yd-qgo (Qt)](https://github.com/slytomcat/yd-go/wiki)
+**Also** pay your attention to the little simplified versions of the indicator [yd-go](https://github.com/slytomcat/yd-go/wiki). It uses D-BUS to communicate with the desktop notification plugin, that's why yd-go is fully independent off Desktop Environment. 
 
 **[Donatations](https://github.com/slytomcat/yandex-disk-indicator/wiki/Donations)**
 
