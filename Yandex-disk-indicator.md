@@ -9,7 +9,7 @@ Interface languages supported: English, Russian, Greek, Bulgarian, Belorussian.
 
 **Also** pay your attention to the little simplified versions of the indicator [yd-go](https://github.com/slytomcat/yd-go/wiki). It uses D-BUS to communicate with the desktop notification plugin, that's why yd-go is fully independent off Desktop Environment. 
 
-**[Donatations](https://github.com/slytomcat/yandex-disk-indicator/wiki/Donations)**
+**[Donations](https://github.com/slytomcat/yandex-disk-indicator/wiki/Donations)**
 
 ## Installation
 
