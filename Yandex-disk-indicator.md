@@ -13,37 +13,36 @@ Interface languages supported: English, Russian, Greek, Bulgarian, Belorussian.
 
 ## Installation
 
-First install the Yandex-disk CLI utility (see instruction on [this Yandex support page](https://yandex.com/support/disk/cli-clients.html#cli-install))		
-		
-Select the appropriate method of installation of the three described below (installation of DEB/RPM package or from source):		
-		
-**_DEB-based distributions (Ubuntu/Debian and derivatives)_**		
-		
-1. Add source and key into your package management system (apt):		
-		
+First install the Yandex-disk CLI utility (see instruction on [this Yandex support page](https://yandex.com/support/disk/cli-clients.html#cli-install))
+
+Select the appropriate method of installation of the three described below (installation of DEB/RPM package or from source):
+
+**_DEB-based distributions (Ubuntu/Debian and derivatives)_**
+
+1. Add source and key into your package management system (apt):
+
     sudo add-apt-repository ppa:slytomcat/ppa
 
-2. Update package directory and install indicator		
-		
-    sudo apt-get update	
-	
-    sudo apt-get install yd-tools		
-		
-All future updates will come automatically from Launchpad PPA.		
-		
-**_RPM-based distributions_**		
-RPM packages with the Indicator can be found [here](https://pkgs.org/search/yandex-disk-indicator) or [here](http://copr.fedorainfracloud.org/coprs/surfernsk/Personal_repos/package/yandex-disk-indicator/) for Fedora.		
-Install RPM via your package manager.		
-		
-**_Installing from GitHub sources_**		
+2. Update package directory and install indicator
+
+    sudo apt-get update<br>
+    sudo apt-get install yd-tools
+
+All future updates will come automatically from [Launchpad PPA](https://launchpad.net/~slytomcat/+archive/ubuntu/ppa).
+
+**_RPM-based distributions_**
+RPM packages with the Indicator can be found [here](https://pkgs.org/search/?q=yandex-disk-indicator) or [here](http://copr.fedorainfracloud.org/coprs/surfernsk/Personal_repos/package/yandex-disk-indicator/) for Fedora.
+Install RPM via your package manager.
+
+**_Installing from GitHub sources_**
 There is no need to compile the sources as the Indicator is written in python/bash code.
 
 1. Check that all dependencies are met. You can find the full list of dependecies [here](https://github.com/slytomcat/yandex-disk-indicator/blob/master/build/yd-tools/debian/control).
-2. Download latest release from [GitHub](https://github.com/slytomcat/yandex-disk-indicator/releases/latest).		
-3. Unzip the archive with sources.		
-4. Go to sub-catalog **build**		
-5. Run the install.sh script with root privileges (**sudo ./install.sh**).		
-		
+2. Download latest release from [GitHub](https://github.com/slytomcat/yandex-disk-indicator/releases/latest).
+3. Unzip the archive with sources.
+4. Go to sub-catalog **build**
+5. Run the install.sh script with root privileges (**sudo ./install.sh**).
+
 NOTE: As this type of installation is done without package management system - there are no automatic updates. You have to manually repeat the described procedure again to update the indicator to a new version.
 
 ## Configuration
